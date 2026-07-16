@@ -144,4 +144,4 @@ docs/                 Threat model + architecture rationale
 
 MIT
 
-Last updated: July 2026
+updated: July 2026
