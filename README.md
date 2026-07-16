@@ -143,3 +143,5 @@ docs/                 Threat model + architecture rationale
 ## License
 
 MIT
+
+Last updated: July 2026
